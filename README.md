@@ -1,139 +1,32 @@
-# Hi 👋, I'm Victor Andrey
+# Hi, I'm Victor Andrey 👋
 
-🚀 **ADS Student | Software Developer in Progress**  
-🇧🇷 Brazil
+**Web developer from Manaus, Brazil** 🇧🇷 — I build websites that help local businesses get found, get contacted and sell.
 
-I'm an **Analysis and Systems Development (ADS)** student passionate about technology, software development, and problem-solving.
+Estudante de ADS na Martha Falcão. Sites rápidos, bonitos e com botão direto pro WhatsApp.
 
-I enjoy building practical projects with **Python**, exploring **software architecture**, developing tools, and learning about **cybersecurity and cloud computing**.
+## 💼 Client work (real, live)
 
-My goal is to transform knowledge into real solutions, continuously improve my skills, and build meaningful technology projects.
+### 🏥 Dra. Ranielli Assem — health website
+Live at **[draranielliassem.com.br](https://draranielliassem.com.br)** — website sold and delivered for a real client, with her own domain.
 
----
+## 🚀 Projects
 
-## 🌐 Where to find me
+- **Manaus Alerta** — report flooding points in Manaus and see recent alerts. Live: https://vandreysouzat-code.github.io/manaus-alerta/
+- **Cloud Security Monitor** — Flask + SQLite dashboard tracking website availability, response time and SSL.
+- **TCP Port Scanner** — Python network auditing tool with HTML/JSON/CSV reports.
+- **BLACKOUT LAB 2.0** — modular Python security testing lab for controlled environments.
+- **Cyber Journey Pentest** — practical cybersecurity notes: WHOIS, DNS, Nmap, Netcat.
 
-<p align="left">
-  <a href="https://github.com/vandreysouzat-code">
-    <img src="https://img.shields.io/badge/GitHub-VANDREYSOUZAT--CODE-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/vandrey/">
-    <img src="https://img.shields.io/badge/LinkedIn-Victor%20Andrey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+## 🛠️ Stack
 
----
+HTML · CSS · JavaScript · Python · Flask · SQLite · Git · Docker · Linux
+Learning: C++ and competitive programming.
 
-## 🧠 What I do
+## 📩 Hire me / Contrate
 
-- 🐍 Python development and automation
-- 🏗️ Building practical software projects
-- 🔍 Network reconnaissance and security testing
-- 🔐 Studying cybersecurity and ethical hacking
-- ☁️ Exploring cloud computing and cloud security
-- 🧪 Software testing and quality improvement
-- 📊 Developing monitoring tools and dashboards
-- 📚 Continuous learning through hands-on projects
+- Instagram: [@vandrey.dev](https://instagram.com/vandrey.dev)
+- Threads: [@reidrey.co](https://threads.com/@reidrey.co)
+- LinkedIn: [linkedin.com/in/vandrey](https://linkedin.com/in/vandrey)
+- Email: Thamvadtech@gmail.com
 
----
-
-## 🛠️ Tech Stack
-
-### Programming & Development
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### Systems & Cybersecurity
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
-
-### DevOps & Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 🛡️ [BLACKOUT LAB 2.0](https://github.com/vandreysouzat-code/BLACKOUT-LAB/tree/refactor/blackout-lab-2.0)
-
-Modular Python security testing laboratory focused on controlled environments.
-
-- Modular architecture
-- Network reconnaissance
-- Web reconnaissance
-- Controlled traffic testing
-- Automated testing and reports
-
-### 🔎 [TCP Port Scanner](https://github.com/vandreysouzat-code/tcp-port-scanner)
-
-Python-based TCP port scanner for authorized network auditing.
-
-- Configurable ports, timeout, and workers
-- HTTP and TLS checks
-- HTML, JSON, and CSV reports
-- Automated tests
-
-### ☁️ [Cloud Security Monitor](https://github.com/vandreysouzat-code/cloud-security-monitor)
-
-A monitoring application built with Flask and SQLite to track website availability and security indicators.
-
-- Website availability monitoring
-- Response time tracking
-- SSL certificate monitoring
-- Dashboard and scheduled checks
-
-### 🧭 [Cyber Journey Pentest](https://github.com/vandreysouzat-code/cyber-Journey-pentest)
-
-A practical cybersecurity learning repository documenting tools and techniques.
-
-- WHOIS and DNS reconnaissance
-- Nmap and Netcat
-- DNSenum and DNSRecon
-- Practical notes and commands
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vandreysouzat-code&theme=tokyonight" alt="GitHub profile summary" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vandreysouzat-code&theme=tokyonight" alt="GitHub statistics" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vandreysouzat-code&theme=tokyonight" alt="Most used commit languages" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vandreysouzat-code&theme=tokyonight&utcOffset=-4" alt="GitHub productive time" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=vandreysouzat-code&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak" />
-</p>
-
----
-
-## 🎯 Currently Learning
-
-- Software development with Python
-- Software engineering fundamentals
-- Cybersecurity and ethical hacking
-- Linux and networking
-- Cloud computing and security
-- Software testing and automation
-
----
-
-## 🚀 Philosophy
-
-> "Great software is built one problem, one solution, and one improvement at a time."
-
-⭐ If you like my work, consider starring a repository.  
-🤝 Always open to learning, collaboration, and new ideas.
+> Great software is built one problem, one solution, and one improvement at a time.
